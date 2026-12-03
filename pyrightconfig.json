@@ -1,0 +1,21 @@
+{
+  "pythonVersion": "3.13",
+  "pythonPlatform": "Windows",
+  "pythonPath": "C:/Users/Rishiraj Jhawar/.gemini/antigravity-ide/scratch/ecotrack/.venv/Scripts/python.exe",
+  "venvPath": ".",
+  "venv": ".venv",
+  "extraPaths": [
+    "C:/Users/Rishiraj Jhawar/.gemini/antigravity-ide/scratch/ecotrack/.venv/Lib/site-packages"
+  ],
+  "include": [
+    "."
+  ],
+  "exclude": [
+    "**/__pycache__",
+    "**/node_modules",
+    ".venv"
+  ],
+  "reportMissingImports": "none",
+  "reportMissingModuleSource": "none",
+  "useLibraryCodeForTypes": true
+}
